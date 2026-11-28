@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Bean & Bliss Café</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-md cafe-navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand cafe-logo" href="index.html">
+                Bean & Bliss
+            </a>
+
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#cafeNavbar">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+
+            <div class="collapse navbar-collapse" id="cafeNavbar">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="menu.html">
+                            Menu
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="offers.html">
+                            Offers
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ================= MENU HERO ================= -->
+
+    <section class="menu-hero">
+
+        <div class="container">
+
+            <div class="menu-hero-content">
+
+                <p>
+                    OUR MENU
+                </p>
+
+                <h1>
+                    Coffee, Desserts & Sweet Moments
+                </h1>
+
+                <span>
+                    Explore our selection of freshly prepared favorites.
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= MENU FILTER ================= -->
+
+<section class="menu-section">
+
+    <div class="container">
+
+        <div class="menu-filter">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="coffee">
+                Coffee
+            </button>
+
+            <button class="filter-btn" data-filter="dessert">
+                Desserts
+            </button>
+
+            <button class="filter-btn" data-filter="cake">
+                Cakes
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= MENU ITEMS ================= -->
+
+<section class="menu-items">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+
+            <!-- ================= COFFEE ================= -->
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="coffee">
+
+                <div class="menu-item-card">
+
+                    <img src="cappuccino.jpg"
+                         alt="Cappuccino">
+
+                    <div class="menu-item-content">
+
+                        <h3>Cappuccino</h3>
+
+                        <p>
+                            Smooth espresso with steamed milk
+                            and a creamy layer of foam.
+                        </p>
+
+                        <span>Rs 450</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="coffee">
+
+                <div class="menu-item-card">
+
+                    <img src="coffee.jpg"
+                         alt="Classic Coffee">
+
+                    <div class="menu-item-content">
+
+                        <h3>Classic Coffee</h3>
+
+                        <p>
+                            Freshly brewed coffee with a rich
+                            aroma and smooth balanced flavor.
+                        </p>
+
+                        <span>Rs 350</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="coffee">
+
+                <div class="menu-item-card">
+
+                    <img src="latte.jpg"
+                         alt="Café Latte">
+
+                    <div class="menu-item-content">
+
+                        <h3>Café Latte</h3>
+
+                        <p>
+                            Smooth espresso blended with
+                            steamed milk for a creamy finish.
+                        </p>
+
+                        <span>Rs 400</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= DESSERTS ================= -->
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="dessert">
+
+                <div class="menu-item-card">
+
+                    <img src="chocolate-dessert.jpg"
+                         alt="Chocolate Dessert">
+
+                    <div class="menu-item-content">
+
+                        <h3>Chocolate Dessert</h3>
+
+                        <p>
+                            A rich chocolate treat with a
+                            smooth texture and delicate finish.
+                        </p>
+
+                        <span>Rs 450</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="dessert">
+
+                <div class="menu-item-card">
+
+                    <img src="brownie.jpg"
+                         alt="Chocolate Brownie">
+
+                    <div class="menu-item-content">
+
+                        <h3>Chocolate Brownie</h3>
+
+                        <p>
+                            Soft and rich chocolate brownie
+                            served fresh from the café kitchen.
+                        </p>
+
+                        <span>Rs 400</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="dessert">
+
+                <div class="menu-item-card">
+
+                    <img src="pastry.jpg"
+                         alt="Fresh Pastry">
+
+                    <div class="menu-item-content">
+
+                        <h3>Fresh Pastry</h3>
+
+                        <p>
+                            Light and buttery pastry prepared
+                            fresh for a delicious café break.
+                        </p>
+
+                        <span>Rs 350</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= CAKES ================= -->
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="cake">
+
+                <div class="menu-item-card">
+
+                    <img src="chocolate-cake.jpg"
+                         alt="Chocolate Cake">
+
+                    <div class="menu-item-content">
+
+                        <h3>Chocolate Cake</h3>
+
+                        <p>
+                            Moist chocolate cake with smooth
+                            chocolate frosting.
+                        </p>
+
+                        <span>Rs 500</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="cake">
+
+                <div class="menu-item-card">
+
+                    <img src="cheesecake.jpg"
+                         alt="Classic Cheesecake">
+
+                    <div class="menu-item-content">
+
+                        <h3>Classic Cheesecake</h3>
+
+                        <p>
+                            Creamy cheesecake with a delicate
+                            biscuit base and smooth finish.
+                        </p>
+
+                        <span>Rs 550</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 menu-item" data-category="cake">
+
+                <div class="menu-item-card">
+
+                    <img src="red-velvet.jpg"
+                         alt="Red Velvet Cake">
+
+                    <div class="menu-item-content">
+
+                        <h3>Red Velvet Cake</h3>
+
+                        <p>
+                            Soft red velvet cake layered with
+                            smooth and creamy frosting.
+                        </p>
+
+                        <span>Rs 550</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CTA ================= -->
+
+<section class="cafe-cta">
+    <div class="container">
+        <div class="cta-content">
+
+            <p class="cta-subtitle">A MOMENT WORTH SAVORING</p>
+
+            <h2>Good Coffee. Great Desserts. Good Times.</h2>
+
+            <p>
+                Visit Bean & Bliss Café and enjoy freshly prepared coffee
+                and desserts in a warm and relaxing atmosphere.
+            </p>
+
+            <a href="contact.html" class="cta-btn">Visit Us</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="cafe-footer">
+
+    <div class="container">
+        <div class="footer-content">
+
+            <div class="footer-about">
+                <h3>Bean & Bliss Café</h3>
+
+                <p>
+                    A cozy coffee and dessert café where
+                    quality flavors, warm moments, and good
+                    company come together.
+                </p>
+            </div>
+
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="offers.html">Offers</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+
+            <div class="footer-contact">
+                <h4>Contact</h4>
+
+                <p>123 Main Street, Lahore</p>
+                <p>City Center</p>
+                <p>+92 300 1234567</p>
+                <p>hello@beanandbliss.com</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Bean & Bliss Café. All Rights Reserved.
+            </p>
+        </div>
+
+    </div>
+
+</footer>
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JS -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
